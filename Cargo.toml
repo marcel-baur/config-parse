@@ -12,7 +12,7 @@ readme = "README.md"
 
 [dependencies]
 yaml-rust = "0.4.5"
-confy = "0.4.0"
+confy = "1.0.0"
 serde = {version="1.0.163", features = ["derive"]}
 config = "0.13.1"
 csv = "1.2"
